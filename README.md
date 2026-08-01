@@ -1,8 +1,6 @@
 # 🚀 DevArchitect AI – Intelligent Backend Architecture & Development Platform
 
-<p align="center">
-  <img src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" alt="DevArchitect AI Banner" width="100%">
-</p>
+
 
 <p align="center">
 
