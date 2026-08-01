@@ -1,0 +1,69 @@
+# Project Proposal – Lab Phase
+
+**Student:** Yassine Kalthoum
+**Project Type:** Individual Project *(Change to "Partner Project" if applicable)*
+
+## Project Title
+
+**AI-Powered Backend Architecture Generator Using Google Gemini AI**
+
+## Project Description
+
+For the Lab Phase, I have chosen to work on an **AI-Powered Backend Architecture Generator**. The objective of this project is to assist software developers in designing scalable backend systems using Artificial Intelligence.
+
+The application will allow users to describe their software project, after which Google Gemini AI will analyze the requirements and generate a recommended backend architecture. The generated output will include folder organization, REST API structure, database recommendations, security practices, and starter boilerplate code.
+
+This project combines modern web development with AI technologies to simplify backend planning and improve developer productivity.
+
+## Main Features
+
+* AI-powered backend architecture generation.
+* Automatic REST API structure suggestions.
+* Backend folder structure generation.
+* MongoDB schema planning and visualization.
+* Redis cache demonstration.
+* Security examples (password hashing and request validation).
+* Interactive dashboard for displaying generated architecture and project roadmap.
+
+## Proposed Technology Stack
+
+### Frontend
+
+* React
+* Vite
+* Tailwind CSS
+
+### Backend
+
+* Node.js
+* Express.js
+
+### Artificial Intelligence
+
+* Google Gemini API
+
+### Database
+
+* MongoDB
+* Mongoose
+
+### Cache
+
+* Redis
+
+## Learning Objectives
+
+Through this project, I aim to strengthen my knowledge in:
+
+* Backend software architecture.
+* Artificial Intelligence integration.
+* REST API development.
+* Database design using MongoDB.
+* Backend security best practices.
+* Full-Stack application development.
+
+## Repository Status
+
+This repository represents the **draft version** of the selected project for the Lab Phase. The project structure has been initialized and will be progressively developed throughout the upcoming laboratory checkpoints by implementing the planned features and improving the overall system.
+
+Thank you.
