@@ -1,0 +1,6 @@
+{
+  "name": "DevArchitect",
+  "description": "Interactive AI-powered full-stack workspace to design architectures, visual data models, complete step-by-step dev roadmaps, and generate modular boilerplates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

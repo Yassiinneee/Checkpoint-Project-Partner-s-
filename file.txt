@@ -1,0 +1,42 @@
+================================================================================
+                    DevArchitect AI - Project Utility & Overview
+================================================================================
+
+DevArchitect AI is a full-stack engineering workspace designed to streamline 
+backend architecture design, database schema planning, security integration, 
+and automated code boilerplate generation.
+
+--------------------------------------------------------------------------------
+1. CORE UTILITY & PURPOSE
+--------------------------------------------------------------------------------
+- Blueprint Generator: Transforms high-level project descriptions into structured
+  production-grade backend specifications using Gemini AI.
+- Automated Boilerplate Engine: Generates real, non-placeholder Node.js/Express 
+  implementation code for individual backend tasks on demand.
+- Interactive Security Gate: Tests input validation (express-validator), XSS 
+  sanitization (xss-clean), and password hashing (bcryptjs) live in browser.
+- Database & Cache Playgrounds: Features Mongoose ORM schema validation for 
+  MongoDB and an in-memory ioredis key-value cache engine for Redis.
+- Architectural Visualization: Provides live entity-relationship diagrams, API 
+  endpoint specs, and interactive task execution tracking.
+- Theme Customization: Supports fluid Light and Dark modes.
+
+--------------------------------------------------------------------------------
+2. INTEGRATED TECH STACK & PACKAGES
+--------------------------------------------------------------------------------
+- Server Engine: Node.js, Express
+- AI Engine: Google Gemini API (@google/genai)
+- HTTP Client: Axios
+- Security & Validation: bcryptjs, express-validator, xss-clean
+- Database & Cache: Mongoose (MongoDB), ioredis (Redis)
+- Frontend: React, Tailwind CSS, Recharts, Lucide React
+
+--------------------------------------------------------------------------------
+3. API ENDPOINTS INCLUDED
+--------------------------------------------------------------------------------
+- POST /api/project/generate            -> Generates complete system blueprint
+- POST /api/project/generate-boilerplate -> Generates production code snippets
+- POST /api/auth/hash-preview            -> Demonstrates bcryptjs & validation
+- POST /api/db/mongodb-test              -> Validates Mongoose schema documents
+- POST /api/cache/redis-test             -> Tests Redis ioredis GET/SET operations
+================================================================================
